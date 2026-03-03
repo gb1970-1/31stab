@@ -1,0 +1,88 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Guess My Vibe</title>
+<style>
+body{
+  margin:0;
+  background:#000;
+  color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
+.wrap{
+  max-width:520px;
+  margin:0 auto;
+  padding:32px 24px;
+}
+.mode{
+  font-size:28px;
+  font-weight:700;
+  margin-bottom:8px;
+}
+.ice{
+  font-size:14px;
+  opacity:.6;
+  margin-bottom:24px;
+}
+.hold{
+  width:100%;
+  padding:16px;
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.15);
+  background:rgba(255,255,255,.08);
+  color:#fff;
+  font-weight:600;
+}
+.analysing{
+  margin-top:12px;
+  font-size:12px;
+  opacity:.5;
+  display:none;
+}
+.percent{
+  font-size:100px;
+  font-weight:900;
+  letter-spacing:-3px;
+  margin-top:24px;
+  opacity:0;
+  transform:scale(.96);
+  transition:.25s ease;
+}
+.percent.show{
+  opacity:1;
+  transform:scale(1);
+}
+.sub{
+  margin-top:8px;
+  font-size:14px;
+  opacity:.7;
+  min-height:24px;
+}
+.share{
+  margin-top:20px;
+  padding:14px;
+  width:100%;
+  border-radius:16px;
+  border:1px solid rgba(255,255,255,.15);
+  background:rgba(255,255,255,.12);
+  color:#fff;
+  font-weight:600;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mode">CRUSH MODE</div>
+  <div class="ice" id="ice"></div>
+  <button class="hold" id="hold">hold to reveal</button>
+  <div class="analysing" id="analysing">analysing…</div>
+  <div class="percent" id="percent"></div>
+  <div class="sub" id="sub"></div>
+  <button class="share" id="share" disabled>share</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
